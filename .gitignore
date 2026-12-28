@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Archives produites par l'application (générées à côté des dossiers)
+*.zip
+*.cbz
+*.cbr
+*.7z
